@@ -1,4 +1,4 @@
-# 🚗 EV Car Price Prediction (Ridge Regression) — ML Task 3
+# 🚗 EV Car Price Prediction (Ridge Regression)
 
 A machine learning notebook (`ML_Task_3.ipynb`) that predicts Indian electric vehicle (EV) prices (`Price`) from vehicle specifications (`Range`, `Power`, `Battery`) using **Ridge Regression** in `scikit-learn`, complete with feature scaling, train/test evaluation, and regularization (`alpha`) tuning.
 
